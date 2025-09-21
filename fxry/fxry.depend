@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1739440562 source:e:\c++\cpp codes\fxry\main.cpp
+	<iostream>
+	<string>
+	<fstream>
+

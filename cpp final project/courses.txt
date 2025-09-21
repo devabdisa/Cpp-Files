@@ -1,0 +1,6 @@
+Course ID: rttr#
+Course Name: rsed
+Instructor: drf
+Credit Hour: 5
+Department: drt
+-----------------------------

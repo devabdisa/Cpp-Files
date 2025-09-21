@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1744750188 source:e:\c++\cpp codes\abdi's\main.cpp
+	<iostream>
+	<string>
+	<limits>
+

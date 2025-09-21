@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1747638915 source:e:\c++\cpp codes\dsa project\main.cpp
+	<iostream>
+	<stack>
+	<list>
+	<vector>
+	<string>
+	<algorithm>
+	<cstdlib>
+	<ctime>
+

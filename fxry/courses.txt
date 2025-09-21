@@ -1,0 +1,6 @@
+Course ID: ec12
+Course Name: cpp
+Instructor: yonas
+Credit Hour: 6
+Department: software
+-----------------------------

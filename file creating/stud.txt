@@ -1,0 +1,9 @@
+hey this is so simple.student name abdisa
+student id 18
+student year 2
+student semester 1
+
+student name abdisa
+student id 1816
+student year 2
+student semester 1

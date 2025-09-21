@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1739267936 source:e:\c++\cpp codes\cpp final project\main.cpp
+	<iostream>
+	<string>
+	<fstream>
+

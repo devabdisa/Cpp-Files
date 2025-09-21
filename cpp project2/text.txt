@@ -1,0 +1,18 @@
+
+course name - c++
+course id - 1
+course instructor - yonas
+course credit-hour - 5
+course department - software
+
+course name - coa
+course id - 2
+course instructor - kasech
+course credit-hour - 5
+course department - software
+
+course name - discrete
+course id - 3
+course instructor - malkanmu
+course credit-hour - 5
+course department - sfodsh
